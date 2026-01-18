@@ -174,6 +174,7 @@ export interface ChannelEffectiveness {
   
   transactionCount: number;
   totalVolume: number;
+  volumeShare?: number;         // % of total procurement volume
   
   avgPriceVsMarket: number;     // % above/below market
   priceVariability: number;     // Coefficient of variation
